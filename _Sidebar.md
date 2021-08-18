@@ -1,4 +1,4 @@
-[* **Home**](https://github.com/LucasAngelim/Paradigma_Funcional/wiki)
+[* **Home**](https://github.com/LucasAngelim/Paradigma_Funcional/wikiReferências)
 
 [* **Definição**](https://github.com/ikimychan/LucasAngelim/wiki/Definição)
 
