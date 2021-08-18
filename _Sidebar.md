@@ -1,15 +1,15 @@
-[* **Home**](https://github.com/LucasAngelim/Paradigma_Funcional/wikiReferências)
+[* **Home**](https://github.com/LucasAngelim/Paradigma_Funcional/wiki)
 
-[* **Definição**](https://github.com/ikimychan/LucasAngelim/wiki/Definição)
+[* **Definição**](https://github.com/LucasAngelim/Paradigma_Funcional/wiki/Definição)
 
-[* **Funções**](https://github.com/ikimychan/LucasAngelim/wiki/Funções)
+[* **Funções**](https://github.com/LucasAngelim/Paradigma_Funcional/wiki/Funções)
 
-[* **Imutabilidade**](https://github.com/ikimychan/LucasAngelim/wiki/Imutabilidade)
+[* **Imutabilidade**](https://github.com/LucasAngelim/Paradigma_Funcional/wiki/Imutabilidade)
 
-[* **Vantangens**](https://github.com/ikimychan/LucasAngelim/wiki/Vantagens)
+[* **Vantangens**](https://github.com/LucasAngelim/Paradigma_Funcional/wiki/Vantagens)
 
-[* **Desvantagens**](https://github.com/ikimychan/LucasAngelim/wiki/Desvantagens)
+[* **Desvantagens**](https://github.com/LucasAngelim/Paradigma_Funcional/wiki/Desvantagens)
 
-[* **Atualidade**](https://github.com/ikimychan/LucasAngelim/wiki/Atualidade)
+[* **Atualidade**](https://github.com/LucasAngelim/Paradigma_Funcional/wiki/Atualidade)
 
-[* **Referências**](https://github.com/ikimychan/LucasAngelim/wiki/Referências)
+[* **Referências**](https://github.com/LucasAngelim/Paradigma_Funcional/wiki/Referências)
