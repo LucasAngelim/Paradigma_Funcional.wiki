@@ -1,0 +1,2 @@
+***
+Ao falar sobre o paradigma funcional, deve-se também considerar a filosofia inerente ao tema de não modificar dados fora das funções. Esta prática significa evitar modificar a entrada de argumentos de uma função, trazendo como principal benefício evitar efeitos colaterais, uma vez que se houver um erro, apenas influencia na função defeituosa, facilitando a localização e a eliminação de erros, principalmente, em um projeto robusto e extenso.
